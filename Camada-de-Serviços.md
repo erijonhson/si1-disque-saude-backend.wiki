@@ -17,3 +17,5 @@
 |GET|/api/unidade/|getAllUnidades()|
 |POST|/api/especialidade/|String incluirEspecialidade(Especialidade, UriComponentsBuilder)|
 |GET|/api/queixa/|List<Queixa> listAllUsers()|
+
+[Teste com Postman](https://www.getpostman.com/collections/c1ac681f04dae64d3c79)!
