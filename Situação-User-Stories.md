@@ -1,4 +1,4 @@
-User Stories padrão:
+**User Stories padrão:**
 
 * Eu, como cidadão, gostaria de adicionar uma queixa sobre alimentos, identificando o estabelecimento e seu endereço, e recebendo o número da queixa para consultar depois. - **OK**
 * Eu, como cidadão, gostaria de consultar o status de uma queixa qualquer, recebendo o seu status e os comentários sobre ela caso ela tenha sido atualizada. - **OK**
@@ -7,7 +7,8 @@ User Stories padrão:
 * Eu, como administrador, gostaria de consultar a média médico por paciente em uma dada unidade de saúde. - **Falta Front e Back**
 
 	
-	User Stories adicionais:
+**User Stories adicionais:**
+
 
 * Eu, como administrador, gostaria de ter o sistema armazenando todos os seus dados de forma persistente em um banco de dados. - **OK**
 * Eu, como administrador, gostaria de logar no sistema para poder modificar o status das queixas e visualizar os relatórios. - **Falta front**
