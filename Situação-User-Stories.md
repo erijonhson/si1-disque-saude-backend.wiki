@@ -1,10 +1,10 @@
 **User Stories padrão:**
 
-* Eu, como cidadão, gostaria de adicionar uma queixa sobre alimentos, identificando o estabelecimento e seu endereço, e recebendo o número da queixa para consultar depois. - **Falta definir Queixa do Tipo Alimento**
+* Eu, como cidadão, gostaria de adicionar uma queixa sobre alimentos, identificando o estabelecimento e seu endereço, e recebendo o número da queixa para consultar depois. - **OK**
 * Eu, como cidadão, gostaria de consultar o status de uma queixa qualquer, recebendo o seu status e os comentários sobre ela caso ela tenha sido atualizada. - **OK**
-* Eu, como cidadão, gostaria de consultar dados sobre uma unidade de saúde, fornecendo um bairro da cidade como entrada. - **Falta Front**
+* Eu, como cidadão, gostaria de consultar dados sobre uma unidade de saúde, fornecendo um bairro da cidade como entrada. - **OK**
 * Eu, como administrador, gostaria de consultar a eficiência do atendimento das queixas, no caso a relação entre queixas abertas e fechadas, dependendo da situação da prefeitura (normal ou extra). - **OK**
-* Eu, como administrador, gostaria de consultar a média médico por paciente em uma dada unidade de saúde. - **Falta Front**
+* Eu, como administrador, gostaria de consultar a média médico por paciente em uma dada unidade de saúde. - **OK**
 
 
 **User Stories adicionais:**
